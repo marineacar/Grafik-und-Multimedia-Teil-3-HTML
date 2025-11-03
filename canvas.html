@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8">
+    <meta name=" "author" content ="Marine">
+   
+    <title>Übung 6.5</title>
+  </head>
+
+  <body>
+    <h2> Canvas Beispiel</h2>
+    <canvas id="info" width="400" height="600"></canvas>
+
+    <script>
+        var infoPic = document.getElementById('info');
+      if (infoPic.getContext) {
+        infoPic = infoPic.getContext('2d');
+        infoPic.fillStyle = "#AAAAAA";
+        infoPic.fillRect(0, 0, 140, 360);
+        infoPic.fillStyle = "#FF8800";
+        infoPic.fillRect(20, 130, 100, 200);
+        infoPic.fillStyle = "#880088";
+        infoPic.beginPath();
+        infoPic.arc(70, 70, 50, 0, 2 * Math.PI, true);
+        infoPic.fill();
+        infoPic.fillStyle = "#880088";
+        infoPic.font = "bold 14px Arial, sans-serif";
+        infoPic.fillText("INFORMATION", 22, 325);
+      }
+    </script>
+  </body>
+
+</html>
